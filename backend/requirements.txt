@@ -1,0 +1,14 @@
+fastapi
+crewai
+uvicorn[standard]
+langchain-google-genai
+google-api-python-client
+google.generativeai
+pydantic
+SQLAlchemy
+httpx
+beautifulsoup4>=4.12
+python-dotenv
+python-multipart
+aiofiles
+regex
